@@ -29,7 +29,7 @@ The evaluation script (`evaluation.py`) measures the performance of the generate
 - **SSIM (Structural Similarity Index)**
 - **LPIPS (Learned Perceptual Image Patch Similarity)**
 
-## Usage
+##  Usage
 
 ### 1. Requirements
 
